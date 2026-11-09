@@ -2,6 +2,8 @@
 
 ## Lab 1 Security baseline
 
+[Completed baseline worksheet](northstar-lab-1-worksheet.md)
+
 **Evidence** · [Authentication log](../evidence/northstar/auth.log) · [Process snapshot](../evidence/northstar/processes.csv)
 
 Read the first five lines to identify the UTC timestamp, hostname, process, and message. Filter authentication failures and successes and group them by source and account.
