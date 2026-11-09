@@ -1,0 +1,7 @@
+{
+  "source": "https://api.first.org/data/v1/epss?cve=CVE-2021-42013&date=2026-06-15",
+  "cve": "CVE-2021-42013",
+  "date": "2026-06-15",
+  "epss": "0.999640000",
+  "percentile": "0.999760000"
+}

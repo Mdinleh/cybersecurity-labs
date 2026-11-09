@@ -1,0 +1,18 @@
+{
+  "asset": "sf-web01",
+  "ip": "192.0.2.80",
+  "environment": "synthetic exercise",
+  "httpd": {
+    "version": "2.4.50",
+    "alias_enabled": true,
+    "cgi_enabled_on_alias": true,
+    "default_deny_outside_alias": false,
+    "proxy_module_enabled": false,
+    "unsafe_proxy_rewrite": false
+  },
+  "services": [
+    {"port": 22, "transport": "tcp", "service": "ssh", "version": "OpenSSH 9.6", "exposure": "management subnet"},
+    {"port": 80, "transport": "tcp", "service": "http", "version": "Apache httpd 2.4.50", "exposure": "lab client subnet"},
+    {"port": 443, "transport": "tcp", "service": "https", "version": "Apache httpd 2.4.50", "exposure": "lab client subnet"}
+  ]
+}

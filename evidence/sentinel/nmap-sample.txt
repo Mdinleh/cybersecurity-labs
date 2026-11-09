@@ -1,0 +1,7 @@
+SYNTHETIC NMAP-STYLE OUTPUT - prepared exercise evidence
+Nmap scan report for sf-web01 (192.0.2.80)
+Host is up (simulated).
+PORT    STATE SERVICE VERSION
+22/tcp  open  ssh     OpenSSH 9.6
+80/tcp  open  http    Apache httpd 2.4.50
+443/tcp open  https   Apache httpd 2.4.50

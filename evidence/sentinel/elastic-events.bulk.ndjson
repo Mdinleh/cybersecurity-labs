@@ -1,0 +1,20 @@
+{"index":{"_index":"sf-lab-events","_id":"win-01"}}
+{"@timestamp":"2026-06-15T09:00:00Z","id":"win-01","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":4624},"user":{"name":"analyst"},"source":{"ip":"192.0.2.20"},"message":"Approved interactive sign-in"}
+{"index":{"_index":"sf-lab-events","_id":"lin-01"}}
+{"@timestamp":"2026-06-15T09:01:00Z","id":"lin-01","host":{"name":"sf-web01","os":{"type":"linux"}},"log":{"level":"info"},"message":"Approved Apache service start"}
+{"index":{"_index":"sf-lab-events","_id":"lin-02"}}
+{"@timestamp":"2026-06-15T09:02:00Z","id":"lin-02","host":{"name":"sf-web01","os":{"type":"linux"}},"log":{"level":"error"},"message":"Synthetic application startup warning"}
+{"index":{"_index":"sf-lab-events","_id":"win-02"}}
+{"@timestamp":"2026-06-15T22:01:00Z","id":"win-02","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":4625},"user":{"name":"svc_ops"},"source":{"ip":"198.51.100.42"},"message":"Failed service-account sign-in"}
+{"index":{"_index":"sf-lab-events","_id":"win-03"}}
+{"@timestamp":"2026-06-15T22:01:10Z","id":"win-03","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":4625},"user":{"name":"svc_ops"},"source":{"ip":"198.51.100.42"},"message":"Failed service-account sign-in"}
+{"index":{"_index":"sf-lab-events","_id":"win-04"}}
+{"@timestamp":"2026-06-15T22:01:25Z","id":"win-04","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":4624},"user":{"name":"svc_ops"},"source":{"ip":"198.51.100.42"},"message":"Unexpected service-account sign-in"}
+{"index":{"_index":"sf-lab-events","_id":"win-05"}}
+{"@timestamp":"2026-06-15T22:02:01Z","id":"win-05","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":1},"process":{"name":"powershell.exe","pid":3104,"entity_id":"sf-ws01-3104-a","parent":{"name":"cmd.exe"}},"payload":"eyJhY3Rpb24iOiJzeW50aGV0aWMtaW52ZW50b3J5IiwiY2FzZSI6IlNGLTAwMSJ9","message":"Unusual PowerShell launch with encoded training data"}
+{"index":{"_index":"sf-lab-events","_id":"win-06"}}
+{"@timestamp":"2026-06-15T22:02:07Z","id":"win-06","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":1},"process":{"name":"update-check.exe","pid":3177,"entity_id":"sf-ws01-3177-a","executable":"C:\\Windows\\Temp\\update-check.exe","parent":{"name":"powershell.exe","pid":3104}},"message":"Unapproved executable started from Windows Temp"}
+{"index":{"_index":"sf-lab-events","_id":"win-07"}}
+{"@timestamp":"2026-06-15T22:03:10Z","id":"win-07","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":3},"process":{"name":"update-check.exe","pid":3177,"entity_id":"sf-ws01-3177-a"},"source":{"ip":"192.0.2.35"},"destination":{"ip":"198.51.100.91","port":8443},"message":"First outbound connection attempt to unexpected port"}
+{"index":{"_index":"sf-lab-events","_id":"win-08"}}
+{"@timestamp":"2026-06-15T22:03:25Z","id":"win-08","host":{"name":"sf-ws01","os":{"type":"windows"}},"winlog":{"event_id":3},"process":{"name":"update-check.exe","pid":3177,"entity_id":"sf-ws01-3177-a"},"source":{"ip":"192.0.2.35"},"destination":{"ip":"198.51.100.91","port":8443},"message":"Second outbound connection attempt to unexpected port"}

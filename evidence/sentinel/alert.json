@@ -1,0 +1,11 @@
+{
+  "case": "SF-001",
+  "timestamp": "2026-06-15T22:03:25Z",
+  "host": "sf-ws01",
+  "source_ip": "192.0.2.35",
+  "destination_ip": "198.51.100.91",
+  "destination_port": 8443,
+  "protocol": "TCP",
+  "summary": "Repeated outbound attempts on an unapproved port",
+  "dataset": "synthetic"
+}

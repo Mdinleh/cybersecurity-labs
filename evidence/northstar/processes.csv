@@ -1,0 +1,6 @@
+pid,process,approved
+1,systemd,true
+742,sshd,true
+911,rsyslogd,true
+1182,cron,true
+2247,python3 /tmp/update-check.py,false

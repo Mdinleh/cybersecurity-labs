@@ -1,0 +1,9 @@
+2026-06-10T08:55:00Z northstar-support sshd[1200]: Accepted password for svc_helpdesk from 192.0.2.25 port 50300 ssh2
+2026-06-10T08:57:00Z northstar-support cron[1182]: Started approved daily inventory
+2026-06-10T08:58:00Z northstar-support sshd[1201]: Failed password for svc_helpdesk from 192.0.2.25 port 50310 ssh2
+2026-06-10T08:58:09Z northstar-support sshd[1201]: Accepted password for svc_helpdesk from 192.0.2.25 port 50310 ssh2
+2026-06-10T09:10:00Z northstar-support rsyslogd[911]: Clock synchronized to lab time source
+2026-06-10T22:14:03Z northstar-support sshd[1202]: Failed password for svc_helpdesk from 203.0.113.77 port 51401 ssh2
+2026-06-10T22:14:09Z northstar-support sshd[1203]: Failed password for svc_helpdesk from 203.0.113.77 port 51402 ssh2
+2026-06-10T22:14:16Z northstar-support sshd[1204]: Failed password for svc_helpdesk from 203.0.113.77 port 51403 ssh2
+2026-06-10T22:14:32Z northstar-support sshd[1205]: Accepted password for svc_helpdesk from 203.0.113.77 port 51404 ssh2
